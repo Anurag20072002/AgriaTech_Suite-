@@ -1,0 +1,10 @@
+.venv/
+myenv/
+tf_env/
+__pycache__/
+*.pyc
+.env
+*.h5
+*.zip
+*.pt
+*.pth
